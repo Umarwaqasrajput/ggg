@@ -1,26 +1,83 @@
-@import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Poppins", sans-serif;
+  background: #fff0f6; /* light pink background */
+  color: #333;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  background: linear-gradient(90deg, #ec4899, #8b5cf6); /* pink to purple */
+  padding: 20px;
+  text-align: center;
+  border-bottom: 4px solid #ec4899;
+}
+
+header h1 {
+  font-size: 32px;
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* Navigation */
+nav {
+  margin-top: 12px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  border-bottom: 2px solid transparent;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  border-bottom: 2px solid #fff;
+  color: #fde2e7;
+}
+
+/* Main */
+main {
+  padding: 70px 20px;
+  text-align: center;
+}
+
+/* Button */
+button {
+  background: #ec4899;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  padding: 14px 30px;
+  margin-top: 25px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #8b5cf6;
+  color: #fff;
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(90deg, #8b5cf6, #ec4899);
+  text-align: center;
+  padding: 18px;
+  border-top: 4px solid #ec4899;
+  margin-top: 60px;
+color: #fff;
 }
